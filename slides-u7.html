@@ -86,7 +86,7 @@ input[type=text],select,textarea{font:inherit;font-size:.9rem;padding:.15rem .4r
 .wtb{position:absolute;pointer-events:auto;min-width:3rem;padding:.1rem .3rem;font:600 1.5rem/1.2 'Lexend',sans-serif;border:2px dashed transparent;border-radius:8px;outline:none;background:transparent;white-space:pre-wrap}
 .wtb:focus,.wtb:hover{border-color:#9aa9b5;background:#ffffffb0}.wtb .x{position:absolute;right:-.6rem;top:-.8rem;width:1.3rem;height:1.3rem;border-radius:50%;background:#d33;color:#fff;font-size:.8rem;line-height:1.3rem;text-align:center;cursor:pointer;display:none}.wtb:hover .x,.wtb:focus .x{display:block}
 .fxs .fx{font-size:1.25rem}.rtext{font-size:1.02rem;line-height:1.3}.rtext,.rqs{max-height:calc(100vh - 8.4rem)}.rq .qq{font-size:1.05rem}.rq .oo{font-size:.95rem}.aud{display:flex;align-items:center;gap:.4rem}.aud audio{margin:.3rem 0}.aud button{white-space:nowrap}
-</style><style id="gk-css">
+.homebtn{display:inline-flex;align-items:center;flex:none;white-space:nowrap;text-decoration:none;color:#10283A;background:#fff;border:2px solid #F4B942;border-radius:14px;padding:.3em .7em;font-weight:800;font-size:.8rem;font-family:inherit}@media(max-width:520px){.homebtn .ht{display:none}}</style><style id="gk-css">
 #gkdock{position:fixed;left:.6rem;bottom:.4rem;z-index:60;display:flex;gap:.4rem}
 #gkdock button{font:inherit;font-weight:800;font-size:.75rem;border:2px solid #10283A;background:#fff;color:#10283A;border-radius:999px;padding:.25rem .7rem;cursor:pointer}
 #gkdock button.on{background:#10283A;color:#fff}#gkdock .dot{display:inline-block;min-width:1.1rem;text-align:center;background:#F5B700;color:#10283A;border-radius:999px;margin-left:.3rem;font-size:.7rem}
@@ -108,7 +108,7 @@ body.shownotes .gkp{bottom:5rem}
 .alb button.g.on{background:#1f9d55;border-color:#1f9d55;color:#fff}.alb button.b.on{background:#d33;border-color:#d33;color:#fff}
 .alsum{background:#eef4fb;border-radius:8px;padding:.3rem .5rem;font-weight:700;margin:.2rem 0}
 </style></head><body>
-<header class="top"><button class="ghost" id="bnav" title="Slides">☰</button><div class="brand">Session 8 · Unit 7</div>
+<header class="top"><a class="homebtn" href="index.html" target="_top" title="Home" onclick="try{var l=top.location.href.replace(/[?#].*$/,'').replace(/[^\/]*$/,'');event.preventDefault();top.location.href=l+'index.html'}catch(e){}"><span>🏠</span><span class="ht"> Home</span></a><button class="ghost" id="bnav" title="Slides">☰</button><div class="brand">Session 8 · Unit 7</div>
 <div class="score">Student <button id="scm">−</button><b id="sc">0</b><button id="scp">+</button></div><div class="sp"></div><span id="testclk"></span>
 <div class="timer" id="timer"><button data-t="10">10s</button><button data-t="30">30s</button><button data-t="60">1′</button><button data-t="180">3′</button><button data-t="300">5′</button><span class="clock" id="clock">0:00</span><button id="tgo">▶</button></div>
 <button class="gold" id="bpk" title="Random word">🎯</button><button id="rvb" title="Download review file for next lesson">💾 <span id="rvn">0</span></button><button class="ghost" id="bnotes" title="Notes (N)">N</button><button class="ghost" id="bfs" title="Full screen (F)">⛶</button></header>
