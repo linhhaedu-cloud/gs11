@@ -152,5 +152,6 @@ function end(){clearInterval(tm);const n=R.items.length,p=R.ok/n;let st=0;
  $('#cp').onclick=()=>{const t=`GS11 Homework Quest · ${nm} · ${unit==='both'?'Unit 6+7':'Unit '+unit}: ${ok}/${n} correct, +${xp} XP, total ${S.xp} XP, ${mist.length} mistakes.`;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>pop('Copied: paste it to your teacher'),()=>prompt('Copy this result:',t))};
  hud()}
 document.addEventListener('keydown',e=>{if(!R)return;const o=app.querySelectorAll('.opt');if(o.length&&!o[0].disabled){const k='abcd1234'.indexOf(e.key.toLowerCase());if(k>=0)o[k%4].click()}else if(e.key==='Enter'&&$('#nx'))$('#nx').click()});
+{const q=new URLSearchParams(location.search);if(['6','7','both'].includes(q.get('u')))unit=q.get('u');if(['q','h','f'].includes(q.get('m')))mode=q.get('m')}
 home();
 </script></body></html>
